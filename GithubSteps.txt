@@ -1,0 +1,22 @@
+#1. Navigate to project
+cd C:\Users\Victor Oseji\Documents\BankTrust Project
+
+#2. Create .gitignore file with Data & .env {used to tell github to not upload some file to the public}
+
+#3. Configure git
+git config --global user.name "Victor Ogechukwu Oseji"
+git config --global user.email "jeremjiose@gmail.com"
+
+#4. Initialize repository
+git Initialize
+
+#5. Add and commit
+git add
+git commit -m "Initial commit: BankTrust Project"
+
+#6.Add remote
+git remote add origin https://github.com/VictorOseji/BankTrust-Project---Python.git
+
+#7. Rename branch and push
+git branch -M main
+git push -u origin main
